@@ -1,6 +1,6 @@
-# Report C-M1 — NguyenTuanDung-2A202603859
+# Report C-M1 — NguyenTuanDung
 
-Frozen at `2026-12-04T13:30:17+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `50d808f66c7e` (git, dirty=False)
+Frozen at `2026-12-04T13:35:07+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `be23f02ccc3a` (git, dirty=False)
 
 ## 0. Pre-flight
 - Benchmark pin verified: **True** (tree `f41886b8be0205b2…`)
